@@ -1,2 +1,3 @@
-# context-drift-detector-test-repo
-This is a repo used to test the context drift detector on. Not an acually application.
+# orders-api
+
+A small TypeScript API. This repo is a synthetic test fixture for context-drift tooling; the code is minimal on purpose.
